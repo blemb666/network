@@ -3,18 +3,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/blemb666/network/releases/latest/download/network-windows-x64.zip"><img src="docs/win.png" width="49%" alt="Скачать для Windows x64 · ZIP"></a>&nbsp;<a href="https://github.com/blemb666/network/releases/latest/download/network-macos-universal.zip"><img src="docs/mac.png" width="49%" alt="Скачать для macOS 13 и новее · Apple Silicon и Intel · ZIP"></a>
+  <a href="https://github.com/blemb666/network/releases/latest/download/network-windows-x64-setup.exe"><img src="docs/win.png" width="49%" alt="Скачать установщик для Windows x64"></a>&nbsp;<a href="https://github.com/blemb666/network/releases/latest/download/network-macos-universal.zip"><img src="docs/mac.png" width="49%" alt="Скачать для macOS 13 и новее · Apple Silicon и Intel · ZIP"></a>
 </p>
 
 <p align="center">
-  <a href="docs/README.md"><b>Руководство</b></a>  ·  <a href="https://github.com/blemb666/network/releases">Все версии</a>  ·  <a href="https://github.com/blemb666/network/releases/latest/download/SHA256SUMS.txt">SHA-256</a>
+  <a href="https://github.com/blemb666/network/releases/latest/download/network-windows-x64.zip">Windows без установки · ZIP</a>  ·  <a href="docs/README.md"><b>Руководство</b></a>  ·  <a href="https://github.com/blemb666/network/releases">Все версии</a>  ·  <a href="https://github.com/blemb666/network/releases/latest/download/SHA256SUMS.txt">SHA-256</a>
 </p>
 
 **сеть** — VPN-клиент для Windows и macOS. Направьте Chrome и Discord через VPN, а Steam и Dota 2 оставьте на прямом подключении. Понадобится своя подписка или конфигурация сервера.
 
 ## Первое подключение
 
-1. **Распакуйте архив.** На Windows запустите `сеть.exe`. На Mac перенесите `Network.app` в «Программы». [Сборка для macOS экспериментальная](docs/README.md#установка).
+1. **Установите приложение.** На Windows откройте установщик и нажмите **Установить**. Затем введите **сеть** в меню **Пуск**. На Mac распакуйте архив и перенесите `Network.app` в «Программы». [Сборка для macOS экспериментальная](docs/README.md#установка).
 2. **Добавьте сервер.** Вставьте ссылку на подписку Remnawave или импортируйте VLESS, JSON или YAML. Откройте **Серверы** сочетанием `Ctrl+K` или `⌘K`, нажмите **Проверить все** и выберите узел.
 3. **Выберите приложения.** В разделе **Профили → Предустановки** отметьте нужные программы и нажмите **Применить профиль**. Вернитесь в **Обзор** и нажмите кнопку питания. Для этого режима нужны права администратора.
 

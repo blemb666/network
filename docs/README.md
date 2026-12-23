@@ -2,11 +2,15 @@
 
 VPN-клиент для Windows x64 и macOS с поддержкой подписок Remnawave, VLESS, REALITY, XHTTP, Mihomo и Xray.
 
-**[Скачать для Windows x64](https://github.com/blemb666/network/releases/latest/download/network-windows-x64.zip)** · **[Скачать для macOS, Apple Silicon и Intel](https://github.com/blemb666/network/releases/latest/download/network-macos-universal.zip)** · [Все выпуски](https://github.com/blemb666/network/releases)
+**[Установщик Windows x64](https://github.com/blemb666/network/releases/latest/download/network-windows-x64-setup.exe)** · **[Windows ZIP](https://github.com/blemb666/network/releases/latest/download/network-windows-x64.zip)** · **[Скачать для macOS, Apple Silicon и Intel](https://github.com/blemb666/network/releases/latest/download/network-macos-universal.zip)** · [Все выпуски](https://github.com/blemb666/network/releases)
 
 ## Установка
 
-**Windows x64.** Распакуйте ZIP в доступную для записи папку и запустите **сеть.exe**. Для интерфейса нужен [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+**Windows x64.** Откройте `network-windows-x64-setup.exe` и нажмите **Установить**. В меню **Пуск** введите **сеть**. Установка действует для текущего пользователя. Чтобы перейти с переносной версии, завершите её через **Выход** в трее. Подписки и настройки сохранятся. Если используете ссылки `cetb://`, заново назначьте приложение в разделе **Обмен**.
+
+Чтобы удалить приложение, откройте **Параметры → Приложения → сеть → Удалить**. Личные настройки и подписки сохранятся.
+
+**Переносная версия Windows.** Распакуйте ZIP в доступную для записи папку и запустите **сеть.exe**. Для интерфейса нужен [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 
 **macOS 13 и новее.** Распакуйте ZIP, перенесите **Network.app** в «Программы» и откройте приложение. Один пакет содержит версии для Apple Silicon и Intel. Это первая экспериментальная сборка для Mac. Она имеет локальную подпись ad hoc, без Developer ID и нотариализации Apple. Если система блокирует запуск, сначала проверьте контрольную сумму архива и ознакомьтесь с [инструкцией Apple](https://support.apple.com/ru-ru/102445).
 
